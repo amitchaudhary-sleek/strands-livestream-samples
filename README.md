@@ -54,7 +54,7 @@ Taking a Strands agent from local development to cloud deployment with Amazon Be
 
 ```bash
 # Clone the repo
-git clone https://github.com/aws-samples/strands-livestream-samples.git
+git clone https://github.com/morganwilliscloud/strands-livestream-samples.git
 cd strands-livestream-samples
 
 # Create a virtual environment

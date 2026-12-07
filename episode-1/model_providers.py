@@ -25,7 +25,7 @@ from strands.models.openai import OpenAIModel
 # )
 
 ollama_model = OllamaModel(
-    host="http://localhost:11434",
+    host="http://localhost:11434", # 127.0.0.1:11434
     model_id="gemma4:latest",
 )
 
